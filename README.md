@@ -1,27 +1,34 @@
 # Oasis Infobyte — Web Development Level 2
 
-This public repository contains four projects completed for the Oasis Infobyte Web Development and Designing internship (Level 2).
+This repository contains four projects completed for the **Oasis Infobyte Web Development and Designing Internship (Level 2)**.
 
 ## Projects
 
-| Project | Folder | Live demo |
-|---|---|---|
-| Calculator | `WebDev-L2-Calculator/` | https://form-function-calculator-5m9k1x.v2.appdeploy.ai/ |
-| Nelson Mandela Tribute Page | `WebDev-L2-Tribute-Page/` | https://nelson-mandela-tribute-the-legacy-archive-3ns4zz.v2.appdeploy.ai/ |
-| To-Do Web App | `WebDev-L2-To-Do-App/` | https://daymark-to-do-workspace-1v0e1q.v2.appdeploy.ai/ |
-| Login & Authentication Demo | `WebDev-L2-Login-Authentication/` | https://secure-simple-authentication-demo-ozjt4u.v2.appdeploy.ai/ |
+| Project | Source & details | Live demo | Evidence |
+|---|---|---|---|
+| Calculator | [Open project](WebDev-L2-Calculator/) | [Try calculator](https://form-function-calculator-5m9k1x.v2.appdeploy.ai/) | [Screenshot & demo video](WebDev-L2-Calculator/Evidence/) |
+| Nelson Mandela Tribute Page | [Open project](WebDev-L2-Tribute-Page/) | [View tribute page](https://nelson-mandela-tribute-the-legacy-archive-3ns4zz.v2.appdeploy.ai/) | [Screenshot & demo video](WebDev-L2-Tribute-Page/Evidence/) |
+| To-Do Web App | [Open project](WebDev-L2-To-Do-App/) | [Try To-Do app](https://daymark-to-do-workspace-1v0e1q.v2.appdeploy.ai/) | [Screenshot & demo video](WebDev-L2-To-Do-App/Evidence/) |
+| Login & Authentication Demo | [Open project](WebDev-L2-Login-Authentication/) | [Try authentication demo](https://secure-simple-authentication-demo-ozjt4u.v2.appdeploy.ai/) | [Screenshot & demo video](WebDev-L2-Login-Authentication/Evidence/) |
 
-## Running a project locally
+## Project overview
 
-Each project is a Vite application. Open the relevant project folder in a terminal and run:
+- **Calculator:** Responsive calculator with arithmetic operations, keyboard input, and error handling.
+- **Tribute Page:** Editorial webpage about Nelson Mandela's life, leadership, and legacy.
+- **To-Do Web App:** Task manager with editing, completion, priorities, categories, search, and due dates.
+- **Login & Authentication:** Educational browser-local registration and login demonstration.
+
+## Run a project locally
+
+Each project is a Vite application. Open its folder in a terminal and run:
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Notes
+## Important note
 
-- The source files and project-specific instructions are included in each project folder.
-- The authentication project is an educational, browser-local demonstration. It does not provide production-grade server-side authentication, email verification, or a remotely protected backend.
-- Live demos are hosted separately from this GitHub repository.
+The authentication project is an educational, browser-local demonstration. It is not production-grade authentication and should not be used with real or reused passwords.
+
+All screenshots and screen-recorded demonstrations are available in the individual **Evidence** folders linked above.
