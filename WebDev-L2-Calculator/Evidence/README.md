@@ -1,6 +1,6 @@
-# Project Evidence
+# Calculator — Evidence
 
-Upload the project screenshot and demonstration video into this folder.
+- [Screen recording (MP4)](Calculator.mp4)
+- [Project screenshot (PNG)](Screenshot%202026-12-04%20123447.png)
 
-- Screenshot: `screenshot.png`
-- Demonstration video: `demo.mp4`
+Project source and details: [Calculator README](../README.md).
