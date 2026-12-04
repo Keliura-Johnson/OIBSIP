@@ -1,6 +1,6 @@
-# Project Evidence
+# Login & Authentication — Evidence
 
-Upload the project screenshot and demonstration video into this folder.
+- [Screen recording (MP4)](Authentication.mp4)
+- [Project screenshot (PNG)](Screenshot%202026-12-04%20130726.png)
 
-- Screenshot: `screenshot.png`
-- Demonstration video: `demo.mp4`
+Project source and details: [Authentication README](../README.md).
