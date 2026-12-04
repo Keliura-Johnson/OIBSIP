@@ -1,103 +1,30 @@
+/* Generated using AppDeploy UI skill */
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-/* Generated using AppDeploy UI skill */
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;800&display=swap');
-:root {
-  font-family: Manrope, sans-serif;
-  color: #f4f2ed;
-  background: #111512;
-}
-* {
-  box-sizing: border-box;
-}
-body {
-  margin: 0;
-  min-height: 100vh;
-  background:
-    radial-gradient(ellipse at 15% 10%, #34432b 0, transparent 42%), #111512;
-  color: #f4f2ed;
-}
-main {
-  width: min(100% - 32px, 720px);
-  margin: 8vh auto;
-  padding: 30px;
-}
-h1 {
-  font-size: clamp(2rem, 6vw, 4rem);
-  letter-spacing: -0.06em;
-}
-p {
-  color: #aeb8ae;
-}
-section {
-  background: #1b211d;
-  border: 1px solid #39443a;
-  border-radius: 24px;
-  padding: 20px;
-  max-width: 420px;
-  margin: 30px auto;
-  box-shadow: 0 24px 70px #0006;
-}
-output {
-  display: block;
-  text-align: right;
-  padding: 12px;
-  background: #101612;
-  font:
-    24px 'DM Mono',
-    monospace;
-  overflow-wrap: anywhere;
-}
-#expression {
-  font-size: 12px;
-  color: #9ba69c;
-  min-height: 40px;
-}
-#result {
-  font-size: 42px;
-}
-.keypad {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 9px;
-  margin-top: 12px;
-}
-.keypad button {
-  border: 0;
-  border-radius: 12px;
-  min-height: 58px;
-  background: #303a32;
-  color: #fff;
-  font:
-    18px 'DM Mono',
-    monospace;
-  cursor: pointer;
-}
-.keypad button:hover {
-  background: #455443;
-}
-.keypad button[data-action='equals'] {
-  background: #c8f169;
-  color: #111512;
-}
-.keypad button[data-action='clear'],
-.keypad button[data-action='delete'] {
-  background: #28351f;
-  color: #c8f169;
-}
-#status {
-  min-height: 20px;
-  color: #ff9c85;
-  font-size: 13px;
-}
-@media (max-width: 480px) {
-  main {
-    padding: 10px;
-    margin: 4vh auto;
-  }
-  .keypad button {
-    min-height: 54px;
-  }
-}
+:root{font-family:Manrope,sans-serif;color:#f3f4ef;background:#0d1411;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;min-height:100vh;color:#f3f4ef;background:radial-gradient(ellipse at 16% 12%,#304c39 0,transparent 34%),radial-gradient(ellipse at 88% 86%,#243b31 0,transparent 30%),#0d1411;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(#b6d4b0 1px,transparent 1px),linear-gradient(90deg,#b6d4b0 1px,transparent 1px);background-size:54px 54px;mask-image:linear-gradient(to bottom,black,transparent 75%)}
+main{position:relative;width:min(100% - 36px,1040px);min-height:100vh;margin:auto;padding:clamp(38px,8vh,82px) 0;display:grid;grid-template-columns:1fr minmax(310px,430px);gap:clamp(28px,7vw,90px);align-items:center}
+main:before{content:"";position:absolute;width:380px;height:380px;border:1px solid #b9d6aa22;border-radius:50%;left:-210px;top:18%;box-shadow:0 0 0 35px #b9d6aa09,0 0 0 75px #b9d6aa06;pointer-events:none}
+h1{font-size:clamp(2.3rem,5.5vw,5rem);line-height:.98;letter-spacing:-.075em;max-width:540px;margin:0 0 18px;font-weight:800}
+main>p{color:#aab9ac;font-size:14px;line-height:1.8;max-width:420px}
+main>p:before{content:"PRECISION / EVERYDAY ARITHMETIC";display:block;font:9px 'DM Mono',monospace;letter-spacing:.18em;color:#c5e7a4;margin-bottom:24px}
+section{position:relative;isolation:isolate;background:linear-gradient(145deg,#26392eec,#121d17f2);border:1px solid #8da88b55;border-radius:28px;padding:22px;max-width:430px;width:100%;margin:0;box-shadow:0 35px 90px #0009,inset 1px 1px #ffffff20;transform:perspective(1100px) rotateY(-4deg) rotateX(2deg);transition:transform .35s,box-shadow .35s;backdrop-filter:blur(18px)}
+section:hover{transform:perspective(1100px) rotateY(0) rotateX(0) translateY(-4px);box-shadow:0 45px 100px #000a,inset 1px 1px #ffffff28}
+section:before{content:"";position:absolute;z-index:-1;inset:8px;border:1px solid #ffffff0c;border-radius:21px;pointer-events:none}
+output{display:block;text-align:right;padding:12px 14px;background:#0c1510;border:1px solid #ffffff12;font:24px 'DM Mono',monospace;overflow-wrap:anywhere}
+#expression{font-size:11px;color:#9cab9d;min-height:42px;border-radius:13px 13px 0 0;padding-top:18px}
+#result{font-size:clamp(36px,6vw,52px);color:#f4f7ef;border-top:0;border-radius:0 0 13px 13px;letter-spacing:-.06em;padding-bottom:18px}
+.keypad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.keypad button{border:1px solid #ffffff12;border-radius:13px;min-height:62px;background:linear-gradient(145deg,#394b3e,#26362c);color:#f7f7f1;font:500 18px 'DM Mono',monospace;cursor:pointer;box-shadow:0 5px 0 #111d16,0 9px 16px #0003;transition:transform .14s,background .14s,box-shadow .14s}
+.keypad button:hover{background:linear-gradient(145deg,#506b53,#354b3b);transform:translateY(-2px);box-shadow:0 7px 0 #111d16,0 13px 20px #0004}
+.keypad button:active{transform:translateY(3px);box-shadow:0 2px 0 #111d16}
+.keypad button[data-action='equals']{background:linear-gradient(145deg,#d9f4ad,#a8d47e);color:#142016;border-color:#e8ffcb;box-shadow:0 5px 0 #67884c,0 9px 16px #0003}
+.keypad button[data-action='clear'],.keypad button[data-action='delete']{background:#263d30;color:#d4efa9;border-color:#526e55}
+#status{min-height:20px;color:#ffad98;font-size:12px;padding:4px 2px}
+@media(max-width:760px){main{grid-template-columns:1fr;justify-items:center;gap:24px;padding:44px 0}main h1,main>p{text-align:center;margin-left:auto;margin-right:auto}main>p{margin-top:0}section{transform:none}section:hover{transform:translateY(-3px)}}
+@media(max-width:420px){main{width:min(100% - 24px,430px);padding:32px 0}section{padding:15px;border-radius:22px}.keypad{gap:8px}.keypad button{min-height:56px;font-size:17px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
