@@ -15,3 +15,19 @@ footer{padding:22px 5vw;background:#1a3028;color:#c4cbbf;display:flex;justify-co
 @media(max-width:800px){.masthead{padding:0 20px}.masthead nav{gap:12px}.issue{display:none}.cover{grid-template-columns:1fr;padding:55px 24px 65px;gap:30px}.cover-index{margin-top:30px}.cover h1{font-size:clamp(72px,17vw,110px)}.cover-image{max-width:520px;width:100%;justify-self:center}.cover-image img{height:400px}.cover-bottom{left:24px;right:24px}.story-section{grid-template-columns:1fr;gap:22px;padding:75px 26px}.section-marker{max-width:100%;display:flex;gap:12px;align-items:center}.section-marker span{margin:0}.dark{padding-left:26px;padding-right:26px}.timeline-section,.legacy-section{padding:75px 26px}.timeline article{grid-template-columns:80px 1fr}.intro-band{padding:65px 26px}.legacy-grid{grid-template-columns:1fr}footer{flex-wrap:wrap}}
 @media(max-width:460px){.masthead nav{font-size:9px;gap:9px}.wordmark{font-size:9px}.cover-image img{height:330px}.cover-image figcaption{font-size:8px}.cover-byline{font-size:8px}.story-content p:not(.eyebrow){font-size:15px}.story-content p.lead{font-size:18px}.fact-strip strong{font-size:27px}.fact-strip span{font-size:8px}}
 @media(prefers-reduced-motion:no-preference){.cover-copy,.cover-image{animation:arrive .8s both}.cover-image{animation-delay:.12s}@keyframes arrive{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}}
+
+/* Editorial depth and tactile interactions */
+:root{scroll-behavior:smooth}
+body{background-image:radial-gradient(ellipse at 85% 8%,#d9c9a52b,transparent 32%)}
+.masthead{position:sticky;top:0;z-index:15;background:#f2eee5ef;backdrop-filter:blur(14px)}
+.cover-image{transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s;transform:perspective(1000px) rotateY(-3deg) rotateX(1deg)}
+.cover-image:hover{transform:perspective(1000px) rotateY(0) rotateX(0) translateY(-6px);box-shadow:0 35px 85px #322d2030}
+.cover-image img{transition:filter .5s,transform .7s;transform:scale(1.015)}
+.cover-image:hover img{filter:grayscale(.45) contrast(1.06);transform:scale(1.04)}
+.story-section,.timeline-section,.legacy-section{position:relative}
+.timeline article,.legacy-grid article{transition:transform .25s ease}
+.timeline article:hover,.legacy-grid article:hover{transform:translateX(7px)}
+.legacy-grid article{background:linear-gradient(145deg,#ffffff08,transparent 75%)}
+.pull-note{box-shadow:8px 10px 0 #b48a4d13}
+@media(max-width:800px){.masthead{position:relative}.cover-image{transform:none}}
+@media(prefers-reduced-motion:reduce){.cover-image,.timeline article,.legacy-grid article{transition:none}}
