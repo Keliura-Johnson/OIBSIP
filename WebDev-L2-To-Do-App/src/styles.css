@@ -11,3 +11,20 @@
 @media(max-width:800px){.app-shell{grid-template-columns:1fr}.rail{position:static;height:auto;min-height:0;padding:14px 18px;display:block}.brand{padding:0 3px 13px}.rail-label,.rail-bottom{display:none}.nav-item{display:inline-flex;width:auto;padding:8px 10px;margin-right:3px;font-size:10px}.nav-item b{display:none}.main{padding:27px 18px}.overview{grid-template-columns:1fr}.progress-card,.focus-card{min-height:145px}.fields{flex-wrap:wrap}.task-heading{align-items:flex-start;flex-direction:column}.task-heading input{max-width:none;width:100%}}
 @media(max-width:480px){.nav-item{gap:5px;font-size:9px;padding:8px 7px}.title-row{flex-wrap:wrap}.title-row input{flex-basis:100%}.title-row button{padding:11px 14px}.fields{gap:9px}.fields label{flex:1;min-width:42%}.fields select,.fields input{max-width:100%;min-width:0;flex:1}.composer{padding:18px}.composer-tag{display:none}.progress-card{padding:18px}.ring{width:90px;height:90px}.ring>div{width:70px;height:70px}.task{grid-template-columns:18px 1fr}.task-actions{grid-column:2;justify-content:flex-end}.task-meta{gap:5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* Polished workspace depth */
+body{background:radial-gradient(ellipse at 84% 8%,#dce6c65c,transparent 30%),radial-gradient(ellipse at 6% 90%,#d7ded0aa,transparent 32%),var(--paper)}
+.rail{box-shadow:12px 0 40px #1d332411}
+.brand-icon{box-shadow:0 7px 18px #d9e8b444;transform:rotate(-5deg)}
+.progress-card,.focus-card,.composer,.task{transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.progress-card{box-shadow:0 18px 38px #20392e20;position:relative;overflow:hidden}
+.progress-card:after{content:"";position:absolute;width:180px;height:180px;border:1px solid #ffffff24;border-radius:50%;right:-55px;top:-90px;box-shadow:0 0 0 20px #ffffff08,0 0 0 42px #ffffff06;pointer-events:none}
+.focus-card{box-shadow:0 12px 30px #463f2c0b}
+.composer{box-shadow:0 18px 48px #36392b0d}
+.composer:focus-within{border-color:#b7c8a6;box-shadow:0 18px 48px #314d3d14,0 0 0 4px #d9e8b433}
+.task{box-shadow:0 5px 16px #36392b08}
+.task:hover{transform:translateY(-3px);box-shadow:0 13px 25px #36392b12;border-color:#b8c7ad}
+.task-actions button{transition:background .15s,transform .15s}
+.task-actions button:hover{transform:translateY(-1px)}
+.ring{filter:drop-shadow(0 7px 12px #20392e20)}
+@media(prefers-reduced-motion:reduce){.progress-card,.focus-card,.composer,.task,.task-actions button{transition:none}}
