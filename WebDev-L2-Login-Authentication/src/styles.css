@@ -9,3 +9,18 @@
 @media(max-width:980px){.shell{grid-template-columns:1fr;gap:12px;padding:20px}.brand{position:static;margin:0 0 10px}.story{padding:12px 4px 0;max-width:700px}.story h1{font-size:46px}.story>p{font-size:13px}.story-card{margin-top:16px}.auth-wrap{padding:0;margin:0 auto;max-width:740px}.auth-card{padding:24px}.dashboard{margin:-24px;min-height:590px}}
 @media(max-width:620px){.shell{padding:16px}.story h1{font-size:39px;margin:14px 0}.story-card,.story-note{display:none}.auth-card{padding:18px;border-radius:18px}.dashboard{grid-template-columns:1fr;margin:-18px;min-height:640px}.dash-side{border-right:0;border-bottom:1px solid #2d3b32;padding:12px 14px;display:grid;grid-template-columns:1fr auto;gap:8px}.side-brand{margin:0}.side-label{display:none}.nav-item{padding:8px 9px;font-size:9px}.side-bottom{grid-column:1/-1;margin-top:4px;padding-top:9px}.dash-main{padding:18px 14px}.stats-grid{grid-template-columns:1fr}.content-grid{grid-template-columns:1fr}.stat-card{padding:12px}.welcome-row h2,.page-heading h2{font-size:24px}.dash-footer{font-size:7px}.online{font-size:7px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* Account workspace depth and focus states */
+body{background:radial-gradient(ellipse at 12% 18%,#355b45 0,transparent 35%),radial-gradient(ellipse at 90% 88%,#334b3a 0,transparent 34%),#101812}
+.auth-card{box-shadow:0 38px 110px #0008,inset 1px 1px #ffffff20;backdrop-filter:blur(18px);transform:perspective(1200px) rotateY(-1.5deg);transition:transform .35s,box-shadow .35s}
+.auth-card:hover{transform:perspective(1200px) rotateY(0) translateY(-3px);box-shadow:0 45px 120px #0009,inset 1px 1px #ffffff25}
+.auth-card:before{content:"";position:absolute;inset:9px;border:1px solid #ffffff0b;border-radius:17px;pointer-events:none}
+.brand-mark{box-shadow:0 7px 20px #c5e7a433}
+.primary{box-shadow:0 5px 0 #79965c,0 12px 22px #0003;transition:transform .15s,box-shadow .15s,background .15s}
+.primary:hover{transform:translateY(-2px);box-shadow:0 7px 0 #79965c,0 15px 26px #0004}
+.primary:active{transform:translateY(2px);box-shadow:0 2px 0 #79965c}
+.stat-card,.content-card{box-shadow:0 12px 28px #0002;transition:transform .2s,border-color .2s}
+.stat-card:hover,.content-card:hover{transform:translateY(-3px);border-color:#718b70}
+input{transition:border-color .18s,box-shadow .18s}
+@media(max-width:980px){.auth-card{transform:none}}
+@media(prefers-reduced-motion:reduce){.auth-card,.primary,.stat-card,.content-card,input{transition:none}}
