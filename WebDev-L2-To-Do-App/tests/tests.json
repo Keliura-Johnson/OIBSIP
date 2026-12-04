@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Add, complete and retain a task",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "add task",
+      "pending list",
+      "complete task",
+      "completed list",
+      "task counts",
+      "localStorage persistence"
+    ],
+    "description": "Checks the main task lifecycle and persistence after reload.",
+    "steps": [
+      "Add task named Prepare internship demo",
+      "Mark it complete",
+      "Refresh the page"
+    ],
+    "expected": "The task moves from pending to completed, counts update, and the completed task remains after refresh."
+  },
+  {
+    "name": "Edit a task inline and delete it",
+    "viewport": "desktop",
+    "covers": ["inline edit", "delete task"],
+    "description": "Checks that a task can be renamed inline and removed from either list.",
+    "steps": [
+      "Add task named Draft notes",
+      "Choose Edit and change it to Draft README",
+      "Save the edit",
+      "Delete the task"
+    ],
+    "expected": "The edited title is visible after saving and the task disappears after deletion."
+  },
+  {
+    "name": "Show friendly empty states and reject blank tasks",
+    "viewport": "mobile",
+    "covers": [
+      "empty states",
+      "blank task validation",
+      "responsive layout",
+      "search filter"
+    ],
+    "description": "Checks mobile presentation, empty messaging and input guardrails.",
+    "steps": [
+      "Open at mobile width with no tasks",
+      "Submit the task form without text",
+      "Enter a search term that matches no task"
+    ],
+    "expected": "Friendly empty messages appear, blank input is rejected with guidance, and the no-results state is readable."
+  }
+]

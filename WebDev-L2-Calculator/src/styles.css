@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Generated using AppDeploy UI skill */
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;800&display=swap');
+:root {
+  font-family: Manrope, sans-serif;
+  color: #f4f2ed;
+  background: #111512;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 15% 10%, #34432b 0, transparent 42%), #111512;
+  color: #f4f2ed;
+}
+main {
+  width: min(100% - 32px, 720px);
+  margin: 8vh auto;
+  padding: 30px;
+}
+h1 {
+  font-size: clamp(2rem, 6vw, 4rem);
+  letter-spacing: -0.06em;
+}
+p {
+  color: #aeb8ae;
+}
+section {
+  background: #1b211d;
+  border: 1px solid #39443a;
+  border-radius: 24px;
+  padding: 20px;
+  max-width: 420px;
+  margin: 30px auto;
+  box-shadow: 0 24px 70px #0006;
+}
+output {
+  display: block;
+  text-align: right;
+  padding: 12px;
+  background: #101612;
+  font:
+    24px 'DM Mono',
+    monospace;
+  overflow-wrap: anywhere;
+}
+#expression {
+  font-size: 12px;
+  color: #9ba69c;
+  min-height: 40px;
+}
+#result {
+  font-size: 42px;
+}
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+  margin-top: 12px;
+}
+.keypad button {
+  border: 0;
+  border-radius: 12px;
+  min-height: 58px;
+  background: #303a32;
+  color: #fff;
+  font:
+    18px 'DM Mono',
+    monospace;
+  cursor: pointer;
+}
+.keypad button:hover {
+  background: #455443;
+}
+.keypad button[data-action='equals'] {
+  background: #c8f169;
+  color: #111512;
+}
+.keypad button[data-action='clear'],
+.keypad button[data-action='delete'] {
+  background: #28351f;
+  color: #c8f169;
+}
+#status {
+  min-height: 20px;
+  color: #ff9c85;
+  font-size: 13px;
+}
+@media (max-width: 480px) {
+  main {
+    padding: 10px;
+    margin: 4vh auto;
+  }
+  .keypad button {
+    min-height: 54px;
+  }
+}

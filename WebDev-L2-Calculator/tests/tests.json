@@ -1,0 +1,40 @@
+[
+  {
+    "name": "Chained arithmetic and precedence",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "number entry",
+      "operator chaining",
+      "operator precedence",
+      "equals"
+    ],
+    "description": "Checks chained calculations respect multiplication precedence.",
+    "steps": ["Enter 5 + 3 × 2", "Press equals"],
+    "expected": "The result is 11."
+  },
+  {
+    "name": "Clear, decimal and backspace",
+    "viewport": "desktop",
+    "covers": ["decimal entry", "backspace", "clear"],
+    "description": "Checks decimal input and editing controls.",
+    "steps": ["Enter 12.5", "Press backspace", "Press clear"],
+    "expected": "Backspace removes the final digit and clear returns the display to zero."
+  },
+  {
+    "name": "Division by zero guardrail",
+    "viewport": "desktop",
+    "covers": ["division by zero", "friendly error"],
+    "description": "Checks invalid division displays an error without crashing.",
+    "steps": ["Enter 8 ÷ 0", "Press equals"],
+    "expected": "A readable division-by-zero message appears and the calculator remains usable."
+  },
+  {
+    "name": "Mobile keyboard interaction",
+    "viewport": "mobile",
+    "covers": ["responsive layout", "keyboard controls"],
+    "description": "Checks narrow layout and keyboard input.",
+    "steps": ["Type 7*6", "Press Enter", "Press Escape"],
+    "expected": "The result is 42 and Escape clears the display."
+  }
+]

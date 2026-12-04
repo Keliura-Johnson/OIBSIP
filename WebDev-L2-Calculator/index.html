@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form & Function Calculator</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Form &amp; Function Calculator</h1>
+      <p>Everyday arithmetic, considered.</p>
+      <section aria-label="Calculator">
+        <output id="expression">Ready</output><output id="result">0</output>
+        <p id="status" role="status"></p>
+        <div id="keypad" class="keypad">
+          <button data-action="clear">C</button
+          ><button data-action="delete" aria-label="Backspace">⌫</button
+          ><button data-action="/">÷</button><button data-action="*">×</button
+          ><button data-action="7">7</button><button data-action="8">8</button
+          ><button data-action="9">9</button><button data-action="-">−</button
+          ><button data-action="4">4</button><button data-action="5">5</button
+          ><button data-action="6">6</button><button data-action="+">+</button
+          ><button data-action="1">1</button><button data-action="2">2</button
+          ><button data-action="3">3</button
+          ><button data-action="equals">=</button
+          ><button data-action="0">0</button><button data-action=".">.</button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

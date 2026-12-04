@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Register and enter a personalised protected dashboard",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "account registration",
+      "automatic dashboard redirect",
+      "personalised dashboard",
+      "session creation"
+    ],
+    "description": "Verifies a new user can register and is taken directly to their own workspace.",
+    "steps": [
+      "Open Create account",
+      "Enter full name Jordan Lee, email jordan.lee@example.com, and password Northstar2026",
+      "Submit the registration form"
+    ],
+    "expected": "The Overview dashboard appears, welcomes Jordan, shows the registered email, and displays an active session."
+  },
+  {
+    "name": "Reject duplicate registration and invalid passwords",
+    "viewport": "desktop",
+    "covers": [
+      "duplicate email validation",
+      "password policy validation",
+      "registration guardrails"
+    ],
+    "description": "Verifies invalid or duplicate registration attempts are blocked with clear feedback.",
+    "setup": [
+      "Register Jordan Lee using jordan.lee@example.com and password Northstar2026"
+    ],
+    "steps": [
+      "Sign out",
+      "Open Create account and try registering jordan.lee@example.com again",
+      "Try a new email with a password shorter than 8 characters or without a number"
+    ],
+    "expected": "The duplicate account is rejected, and the weak password is rejected with a clear validation message."
+  },
+  {
+    "name": "Protect dashboard and sign out",
+    "viewport": "desktop",
+    "covers": [
+      "anonymous protected-route denial",
+      "successful sign-in",
+      "logout",
+      "session termination"
+    ],
+    "description": "Verifies an anonymous visitor cannot open the dashboard and a signed-in user can sign out.",
+    "steps": [
+      "Open #dashboard in a fresh browser session without signing in",
+      "Verify the app returns to the sign-in screen",
+      "Sign in as jordan.lee@example.com with Northstar2026",
+      "Select Sign out"
+    ],
+    "expected": "Anonymous access is redirected to sign in; after successful sign-in the dashboard appears; signing out returns to sign in and removes the active session."
+  },
+  {
+    "name": "Update profile and change password",
+    "viewport": "mobile",
+    "covers": [
+      "profile update persistence",
+      "password change",
+      "current-password validation",
+      "responsive account settings"
+    ],
+    "description": "Verifies a signed-in user can update their profile and change their password from the workspace.",
+    "setup": [
+      "Register Jordan Lee using jordan.lee@example.com and password Northstar2026"
+    ],
+    "steps": [
+      "Open My profile and change the name to Jordan A. Lee, then save",
+      "Open Security and enter an incorrect current password with a valid new password",
+      "Enter the correct current password Northstar2026 and a new password Northstar2027, then update",
+      "Sign out and sign in using the new password"
+    ],
+    "expected": "The updated profile name remains visible; an incorrect current password is rejected; the new password is accepted for the next sign-in."
+  }
+]

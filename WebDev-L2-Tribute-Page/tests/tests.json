@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Read the tribute and follow the life timeline",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "page title and tagline",
+      "prominent sourced portrait",
+      "original biography paragraphs",
+      "timeline milestones",
+      "quote block"
+    ],
+    "description": "Verifies the main tribute content and its sourced visual are present and readable.",
+    "steps": [
+      "Open the tribute page",
+      "Read the biography section",
+      "Scroll to the timeline and quote"
+    ],
+    "expected": "The page presents Nelson Mandela with a portrait, original biography text, chronological milestones and a distinct quote."
+  },
+  {
+    "name": "Responsive layout and reading progress",
+    "viewport": "mobile",
+    "covers": [
+      "responsive layout",
+      "mobile navigation",
+      "scroll progress indicator"
+    ],
+    "description": "Checks the page adapts to a narrow viewport and its reading progress indicator updates.",
+    "steps": [
+      "Open at a 375px mobile viewport",
+      "Scroll down the page",
+      "Use the back-to-top control"
+    ],
+    "expected": "Content remains readable without horizontal overflow, progress updates while scrolling, and back-to-top returns to the page header."
+  },
+  {
+    "name": "Open portrait and biography source credits",
+    "viewport": "desktop",
+    "covers": ["image attribution", "biography source links"],
+    "description": "Checks the portrait credit and factual source links are available.",
+    "steps": [
+      "Activate the portrait credit link",
+      "Activate the Nelson Mandela Foundation biography source link"
+    ],
+    "expected": "The links open the relevant Wikimedia Commons image record and Nelson Mandela Foundation biography."
+  }
+]

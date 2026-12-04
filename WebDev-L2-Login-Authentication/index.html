@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111a16" />
+    <title>Northstar — Account Workspace</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <header class="brand"><span class="brand-mark">N</span><span>NORTHSTAR <small>ACCOUNT WORKSPACE</small></span></header>
+      <section class="story">
+        <div class="kicker">Oasis Infobyte · Level 02 · Task 04</div>
+        <h1>A better way<br />to manage<br /><em>your space.</em></h1>
+        <p>A complete account experience: create your profile, sign in securely, and continue to a personal workspace with account controls and a protected session.</p>
+        <div class="story-card"><span class="dot"></span><div><strong>Private by design</strong><br />Your dashboard is available only after a successful sign-in.</div></div>
+        <div class="story-note">A front-end learning project demonstrating authentication concepts.</div>
+      </section>
+      <section class="auth-wrap">
+        <div class="auth-card">
+          <div class="auth-view" id="authView">
+            <div class="auth-brand"><span class="brand-mark">N</span><div><strong>Northstar</strong><small>YOUR PERSONAL WORKSPACE</small></div></div>
+            <div class="tabs"><button id="loginTab" class="active" type="button">Sign in</button><button id="registerTab" type="button">Create account</button></div>
+            <form id="authForm" novalidate>
+              <h2 id="formTitle">Welcome back.</h2>
+              <p class="sub" id="formSub">Sign in to continue to your workspace.</p>
+              <div class="field" id="nameField" hidden><label for="fullName">Full name</label><input id="fullName" name="fullName" type="text" placeholder="e.g. Alex Morgan" autocomplete="name" /></div>
+              <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required /></div>
+              <div class="field"><label for="password">Password</label><div class="input-wrap"><input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required /><button type="button" class="show-btn" id="showPassword">SHOW</button></div><div class="password-meter" id="meterWrap" hidden><span id="meter"></span></div><div class="hint" id="passwordHint" hidden>At least 8 characters and one number.</div></div>
+              <button class="primary" id="submitButton" type="submit">Sign in <span>↗</span></button>
+              <div class="message" id="message" role="status" aria-live="polite"></div>
+            </form>
+            <p class="privacy">Demo note: accounts are stored in this browser only. Passwords use salted PBKDF2 hashing. This client-side project is for learning and is not a production authentication service.</p>
+          </div>
+          <div class="dashboard" id="dashboard">
+            <aside class="dash-side">
+              <div class="side-brand"><span class="brand-mark">N</span><strong>Northstar</strong></div>
+              <div class="side-label">WORKSPACE</div>
+              <button class="nav-item active" data-page="overview"><span>◫</span> Overview</button>
+              <button class="nav-item" data-page="profile"><span>◎</span> My profile</button>
+              <button class="nav-item" data-page="security"><span>⌑</span> Security</button>
+              <div class="side-bottom"><div class="mini-avatar" id="sideAvatar">U</div><div class="side-user"><strong id="sideName">User</strong><small id="sideEmail"></small></div><button id="logout" class="icon-button" title="Sign out" aria-label="Sign out">↗</button></div>
+            </aside>
+            <main class="dash-main">
+              <div class="dash-top"><div><span class="kicker">YOUR PERSONAL SPACE</span><div class="date-line" id="todayDate"></div></div><div class="online"><span></span> SESSION ACTIVE</div></div>
+              <section class="page active" id="page-overview">
+                <div class="welcome-row"><div><h2 id="welcomeTitle">Good day.</h2><p class="sub">Here’s what’s happening with your account.</p></div><div class="avatar-large" id="welcomeAvatar">U</div></div>
+                <div class="stats-grid"><article class="stat-card"><span>ACCOUNT STATUS</span><strong><i class="status-dot"></i> Active</strong><small>Your account is ready to use</small></article><article class="stat-card"><span>MEMBER SINCE</span><strong id="memberSince">Today</strong><small>Your Northstar journey began</small></article><article class="stat-card"><span>SECURITY</span><strong>Protected</strong><small>Password stored as a salted hash</small></article></div>
+                <div class="content-grid"><article class="content-card"><div class="card-heading"><div><span class="kicker">ACCOUNT OVERVIEW</span><h3>Your details</h3></div><button class="text-action" data-goto="profile">Edit profile ↗</button></div><div class="detail-row"><span>Full name</span><strong id="overviewName">—</strong></div><div class="detail-row"><span>Email address</span><strong id="overviewEmail">—</strong></div><div class="detail-row"><span>Account type</span><strong>Personal</strong></div><div class="detail-row"><span>Account status</span><strong class="good">Verified locally</strong></div></article><article class="content-card"><span class="kicker">QUICK ACTIONS</span><h3>Manage your space</h3><button class="action-row" data-goto="profile"><span class="action-icon">◎</span><span><strong>Update your profile</strong><small>Keep your account details current</small></span><b>→</b></button><button class="action-row" data-goto="security"><span class="action-icon">⌑</span><span><strong>Review security</strong><small>Change your password</small></span><b>→</b></button></article></div>
+                <article class="content-card activity-card"><div class="card-heading"><div><span class="kicker">RECENT ACTIVITY</span><h3>Account activity</h3></div><span class="activity-tag">THIS SESSION</span></div><div class="activity-line"><span class="activity-check">✓</span><div><strong>Signed in successfully</strong><small id="loginTime">Just now · This browser</small></div><span class="activity-state">Completed</span></div><div class="activity-line"><span class="activity-check">✓</span><div><strong>Account created</strong><small id="createdTime">Your registration date</small></div><span class="activity-state">Completed</span></div></article>
+              </section>
+              <section class="page" id="page-profile">
+                <div class="page-heading"><span class="kicker">ACCOUNT SETTINGS</span><h2>My profile</h2><p class="sub">Manage the information associated with your account.</p></div>
+                <article class="content-card profile-card"><div class="profile-head"><div class="avatar-large" id="profileAvatar">U</div><div><h3 id="profileDisplayName">Your profile</h3><p id="profileDisplayEmail"></p></div></div><form id="profileForm"><div class="field"><label for="profileName">Full name</label><input id="profileName" required maxlength="70" /></div><div class="field"><label for="profileEmail">Email address</label><input id="profileEmail" disabled /></div><button class="primary compact" type="submit">Save changes <span>↗</span></button><div class="message" id="profileMessage" role="status"></div></form></article>
+              </section>
+              <section class="page" id="page-security">
+                <div class="page-heading"><span class="kicker">ACCOUNT SETTINGS</span><h2>Security</h2><p class="sub">Keep your sign-in details up to date.</p></div>
+                <article class="content-card security-card"><div class="security-intro"><span class="security-symbol">⌑</span><div><h3>Change password</h3><p>Choose a new password you do not use elsewhere.</p></div></div><form id="passwordForm"><div class="field"><label for="currentPassword">Current password</label><input id="currentPassword" type="password" autocomplete="current-password" required /></div><div class="field"><label for="newPassword">New password</label><input id="newPassword" type="password" autocomplete="new-password" required /><div class="hint">At least 8 characters and one number.</div></div><button class="primary compact" type="submit">Update password <span>↗</span></button><div class="message" id="securityMessage" role="status"></div></form></article>
+                <article class="content-card security-foot"><strong>Browser-based demo</strong><p>This project keeps account records in local browser storage. It demonstrates password hashing and protected views, but real applications should use a trusted server or authentication provider.</p></article>
+              </section>
+              <footer class="dash-footer">NORTHSTAR WORKSPACE <span>·</span> OASIS INFOBYTE LEVEL 02 PROJECT</footer>
+            </main>
+          </div>
+          <div class="footer">NORTHSTAR · ACCOUNT WORKSPACE</div>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>
